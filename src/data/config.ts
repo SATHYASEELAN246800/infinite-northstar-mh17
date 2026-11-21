@@ -54,7 +54,7 @@ export const BRAND_CONFIG: BrandConfig = {
   whatsappNumber: "1234567890", // Owner updates this single field with their phone number (e.g. 919876543210)
   whatsappDisplay: "+1 (Configure in config.ts)",
   whatsappDefaultMessage: "Hello INFINITE NORTHSTAR MH17, I would like to discuss a technology project.",
-  locationArea: "Global Remote Services & Custom Digital Delivery",
+  locationArea: "Tamil Nadu, India • Global Remote & Custom Delivery",
   socialLinks: {
     github: "https://github.com/",
     linkedin: "https://linkedin.com/in/",

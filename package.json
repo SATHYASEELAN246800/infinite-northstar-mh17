@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && node scripts/prerender.cjs",
+    "build:prerender": "tsc -b && node scripts/prerender.cjs",
     "lint": "oxlint",
     "preview": "vite preview",
     "deploy:surge": "npx surge dist infinite-northstar-mh17.surge.sh",
@@ -25,6 +26,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
     "oxlint": "^1.90.0",
+    "sharp": "^0.35.5",
     "surge": "^0.57.1",
     "typescript": "~7.0.2",
     "vite": "^8.3.6"
