@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8D5A5" />
+      <stop offset="50%" stop-color="#D6B46A" />
+      <stop offset="100%" stop-color="#997732" />
+    </linearGradient>
+    <linearGradient id="violetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#5B21B6" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D6B46A" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#08080B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <!-- Background circle for favicon clarity -->
+  <rect width="64" height="64" rx="14" fill="#08080B" />
+  <circle cx="32" cy="32" r="28" stroke="#D6B46A" stroke-width="0.75" stroke-opacity="0.3" stroke-dasharray="2 3" />
+  <circle cx="32" cy="32" r="20" stroke="#8B5CF6" stroke-width="0.5" stroke-opacity="0.4" />
+  <circle cx="32" cy="32" r="16" fill="url(#glow)" />
+  
+  <!-- Diagonal arms (Purple/Violet) -->
+  <polygon points="32,22 34.5,29.5 42,32 34.5,34.5 32,42 29.5,34.5 22,32 29.5,29.5" fill="url(#violetGrad)" opacity="0.85" transform="rotate(45 32 32)" />
+  
+  <!-- Cardinal Star Arms (Gold) -->
+  <!-- North arm -->
+  <polygon points="32,6 34.8,27.5 32,32" fill="url(#goldGrad)" />
+  <polygon points="32,6 29.2,27.5 32,32" fill="#997732" />
+  <!-- South arm -->
+  <polygon points="32,58 34.8,36.5 32,32" fill="#997732" />
+  <polygon points="32,58 29.2,36.5 32,32" fill="url(#goldGrad)" />
+  <!-- East arm -->
+  <polygon points="58,32 36.5,29.2 32,32" fill="url(#goldGrad)" />
+  <polygon points="58,32 36.5,34.8 32,32" fill="#997732" />
+  <!-- West arm -->
+  <polygon points="6,32 27.5,29.2 32,32" fill="#997732" />
+  <polygon points="6,32 27.5,34.8 32,32" fill="url(#goldGrad)" />
+  
+  <!-- Center Core -->
+  <circle cx="32" cy="32" r="3" fill="#FFFFFF" />
+  <circle cx="32" cy="32" r="1.5" fill="#D6B46A" />
+</svg>
