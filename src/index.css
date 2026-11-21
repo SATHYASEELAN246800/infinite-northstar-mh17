@@ -24,6 +24,9 @@
     scroll-behavior: smooth;
     color-scheme: dark;
     background-color: #08080B;
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100vw;
   }
 
   body {
@@ -31,6 +34,10 @@
     color: #FFFFFF;
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     overflow-x: hidden;
+    width: 100%;
+    max-width: 100vw;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   /* Custom Luxury Scrollbar */
@@ -253,9 +260,11 @@
   animation: liveDotGlow 2s infinite;
 }
 
-/* Section Containment for 120 FPS Scrolling */
+/* Section Isolation for smooth scrolling without clipping */
 section {
-  contain: content;
+  position: relative;
+  width: 100%;
+  max-width: 100vw;
 }
 
 /* Reduced motion accessibility */

@@ -64,7 +64,7 @@ export const InsightsSection: React.FC<InsightsSectionProps> = ({ onOpenContact 
                 </p>
               </div>
 
-              <div className="pt-4 border-t border-white/10 flex items-center justify-between">
+              <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5">
                 <span className="text-xs font-bold text-[#94A3B8]">
                   By {article.publishedDate} • Sathiyaseelan
                 </span>

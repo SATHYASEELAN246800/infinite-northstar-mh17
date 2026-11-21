@@ -32,7 +32,7 @@ export const FounderSection: React.FC<FounderSectionProps> = ({ onOpenContact })
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Column: Spectacular Abstract Celestial Astrolabe Portrait */}
           <div className="lg:col-span-5 flex justify-center scroll-reveal-left">
-            <div className="multicolor-border-card relative w-80 h-96 sm:w-88 sm:h-[420px] p-6 shadow-[0_25px_60px_rgba(0,0,0,0.95)] flex flex-col items-center justify-center overflow-hidden group">
+            <div className="multicolor-border-card relative w-full max-w-[320px] h-[390px] sm:max-w-[350px] sm:h-[420px] p-6 shadow-[0_25px_60px_rgba(0,0,0,0.95)] flex flex-col items-center justify-center overflow-hidden group">
               {/* Internal multi-color radiant glow */}
               <div 
                 className="absolute inset-0 bg-radial from-[#D6B46A]/20 via-[#8B5CF6]/12 to-transparent blur-2xl" 
@@ -117,10 +117,10 @@ export const FounderSection: React.FC<FounderSectionProps> = ({ onOpenContact })
             </div>
 
             {/* Actions */}
-            <div className="flex flex-wrap items-center gap-4 pt-4">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 pt-4">
               <button
                 onClick={onOpenContact}
-                className="flex items-center gap-2 px-7 py-4 rounded-xl text-xs font-black text-[#08080B] bg-gradient-to-r from-[#FFF5E1] via-[#FDE096] to-[#D6B46A] hover:brightness-110 active:scale-95 transition-all shadow-[0_0_30px_rgba(214,180,106,0.35)]"
+                className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 rounded-xl text-xs font-black text-[#08080B] bg-gradient-to-r from-[#FFF5E1] via-[#FDE096] to-[#D6B46A] hover:brightness-110 active:scale-95 transition-all shadow-[0_0_30px_rgba(214,180,106,0.35)]"
               >
                 <span>Discuss a Requirement with Sathiyaseelan</span>
                 <ArrowRight className="w-4 h-4" />
@@ -130,7 +130,7 @@ export const FounderSection: React.FC<FounderSectionProps> = ({ onOpenContact })
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 px-6 py-4 rounded-xl text-xs font-bold text-[#C4B5FD] bg-[#8B5CF6]/20 hover:bg-[#8B5CF6]/30 border border-[#8B5CF6]/40 active:scale-95 transition-all shadow-[0_0_20px_rgba(139,92,246,0.25)]"
+                className="w-full sm:w-auto flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 sm:py-4 rounded-xl text-xs font-bold text-[#C4B5FD] bg-[#8B5CF6]/20 hover:bg-[#8B5CF6]/30 border border-[#8B5CF6]/40 active:scale-95 transition-all shadow-[0_0_20px_rgba(139,92,246,0.25)]"
               >
                 <MessageSquare className="w-4 h-4 text-[#A78BFA]" />
                 <span>Direct WhatsApp</span>

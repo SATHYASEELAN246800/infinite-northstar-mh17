@@ -120,16 +120,16 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onOpenContact 
                 </div>
 
                 {/* Actions */}
-                <div className="flex items-center gap-2.5">
+                <div className="flex flex-col xs:flex-row items-stretch sm:items-center gap-2">
                   <button
                     onClick={() => setActiveModalProject(project)}
-                    className="flex-1 py-3 rounded-xl text-xs font-bold text-white bg-[#1A1A26] hover:bg-[#242436] border border-white/15 transition-all shadow-md group-hover:border-[#D6B46A]/40"
+                    className="flex-1 py-2.5 sm:py-3 px-3 rounded-xl text-xs font-bold text-white bg-[#1A1A26] hover:bg-[#242436] border border-white/15 transition-all shadow-md group-hover:border-[#D6B46A]/40 text-center truncate"
                   >
                     Explore Architecture
                   </button>
                   <button
                     onClick={() => onOpenContact(`Project: ${project.name}`)}
-                    className="px-4 py-3 rounded-xl text-xs font-black text-[#08080B] bg-gradient-to-r from-[#FDE096] to-[#D6B46A] hover:brightness-110 active:scale-95 transition-all shadow-[0_0_15px_rgba(214,180,106,0.3)]"
+                    className="px-4 py-2.5 sm:py-3 rounded-xl text-xs font-black text-[#08080B] bg-gradient-to-r from-[#FDE096] to-[#D6B46A] hover:brightness-110 active:scale-95 transition-all shadow-[0_0_15px_rgba(214,180,106,0.3)] text-center shrink-0"
                   >
                     Inquire
                   </button>

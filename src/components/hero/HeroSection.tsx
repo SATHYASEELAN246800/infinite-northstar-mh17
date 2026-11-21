@@ -81,13 +81,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenContact }) => {
 
       <div className="max-w-6xl mx-auto text-center relative z-10 w-full">
         {/* Domain Badge (The Company Name is anchored prominently in the Header) */}
-        <div className="inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-[#12121A]/85 border border-[#D6B46A]/35 backdrop-blur-xl mb-5 sm:mb-6 shadow-[0_0_20px_rgba(214,180,106,0.15)] animate-in fade-in duration-500">
+        <div className="inline-flex max-w-full flex-wrap items-center justify-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 rounded-full bg-[#12121A]/85 border border-[#D6B46A]/35 backdrop-blur-xl mb-5 sm:mb-6 shadow-[0_0_20px_rgba(214,180,106,0.15)] animate-in fade-in duration-500">
           <span className="w-2 sm:w-2.5 h-2 sm:h-2.5 rounded-full bg-emerald-400 animate-live-dot shrink-0" />
-          <span className="text-[11px] sm:text-xs font-bold text-white tracking-wide">
-            {BRAND_CONFIG.brandCategory}
+          <span className="text-[10px] sm:text-xs font-bold text-white tracking-wide text-center">
+            AI • Software • Automation • IT Infrastructure • Engineering
           </span>
-          <span className="text-white/20 hidden xs:inline">•</span>
-          <span className="text-[11px] sm:text-xs font-semibold text-[#FDE096] hidden xs:inline">
+          <span className="text-white/20 hidden md:inline">•</span>
+          <span className="text-[10px] sm:text-xs font-semibold text-[#FDE096] hidden md:inline">
             Directed by {BRAND_CONFIG.founderName}
           </span>
         </div>

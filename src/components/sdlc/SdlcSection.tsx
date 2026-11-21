@@ -38,11 +38,14 @@ export const SdlcSection: React.FC = () => {
         <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2.5 mb-10 max-w-6xl mx-auto scroll-reveal">
           {SDLC_PHASES.map((phase, idx) => {
             const isActive = idx === activePhaseIndex;
+            const isLastOnMobile = idx === 6;
             return (
               <button
                 key={phase.number}
                 onClick={() => setActivePhaseIndex(idx)}
                 className={`p-3.5 rounded-2xl border text-left transition-all duration-300 relative ${
+                  isLastOnMobile ? "col-span-2 sm:col-span-1" : ""
+                } ${
                   isActive
                     ? "bg-[#1E1E2C] border-[#D6B46A] shadow-[0_0_25px_rgba(214,180,106,0.35)] scale-105"
                     : "bg-[#0F0F16]/90 border-white/10 hover:border-white/25 text-[#94A3B8]"

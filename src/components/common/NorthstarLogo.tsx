@@ -83,16 +83,16 @@ export const NorthstarLogo: React.FC<NorthstarLogoProps> = ({
 
       {/* Brand Typography with Enhanced Contrast & Visibility */}
       {showText && (
-        <div className="flex flex-col text-left">
-          <div className="flex items-center gap-1.5 sm:gap-2">
-            <span className="font-['Space_Grotesk',sans-serif] font-black tracking-wide sm:tracking-wider text-white text-sm sm:text-base lg:text-lg drop-shadow-[0_2px_10px_rgba(255,255,255,0.2)]">
+        <div className="flex flex-col text-left shrink-0">
+          <div className="flex items-center gap-1 sm:gap-2">
+            <span className="font-['Space_Grotesk',sans-serif] font-black tracking-tight xs:tracking-normal sm:tracking-wider text-white text-[13px] xs:text-sm sm:text-base lg:text-lg drop-shadow-[0_2px_10px_rgba(255,255,255,0.2)] whitespace-nowrap">
               INFINITE NORTHSTAR
             </span>
-            <span className="text-[10px] sm:text-xs font-black px-1.5 sm:px-2 py-0.5 rounded-md bg-gradient-to-r from-[#D6B46A]/25 to-[#FDE096]/20 text-[#FDE096] border border-[#D6B46A]/50 shadow-[0_0_12px_rgba(214,180,106,0.25)]">
+            <span className="text-[9px] sm:text-xs font-black px-1 sm:px-2 py-0.5 rounded-md bg-gradient-to-r from-[#D6B46A]/25 to-[#FDE096]/20 text-[#FDE096] border border-[#D6B46A]/50 shadow-[0_0_12px_rgba(214,180,106,0.25)] shrink-0">
               MH17
             </span>
           </div>
-          <span className="text-[8.5px] sm:text-[10px] font-bold tracking-[0.2em] sm:tracking-[0.22em] text-[#C4B5FD] uppercase mt-0.5">
+          <span className="text-[8px] sm:text-[10px] font-bold tracking-[0.15em] sm:tracking-[0.22em] text-[#C4B5FD] uppercase mt-0.5 whitespace-nowrap">
             AI • Software • Automation • IT
           </span>
         </div>

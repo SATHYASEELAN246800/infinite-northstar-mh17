@@ -49,10 +49,24 @@ export function useScrollReveal() {
     const elements = document.querySelectorAll(".scroll-reveal, .scroll-reveal-left, .scroll-reveal-right");
     elements.forEach((el) => observer.observe(el));
 
+    // Dynamic MutationObserver to automatically register filtered or dynamically added cards
+    const mutationObserver = new MutationObserver(() => {
+      const newElements = document.querySelectorAll(
+        ".scroll-reveal:not([data-observed]), .scroll-reveal-left:not([data-observed]), .scroll-reveal-right:not([data-observed])"
+      );
+      newElements.forEach((el) => {
+        el.setAttribute("data-observed", "true");
+        observer.observe(el);
+      });
+    });
+
+    mutationObserver.observe(document.body, { childList: true, subtree: true });
+
     return () => {
       window.removeEventListener("scroll", handleScroll);
       elements.forEach((el) => observer.unobserve(el));
       observer.disconnect();
+      mutationObserver.disconnect();
     };
   }, []);
 }

@@ -131,7 +131,7 @@ export const ServiceExplorer: React.FC<ServiceExplorerProps> = ({
           </div>
 
           {/* Active Filter Metrics */}
-          <div className="flex items-center justify-between text-xs text-[#94A3B8] max-w-5xl mx-auto px-2">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#94A3B8] max-w-5xl mx-auto px-2 text-center sm:text-left">
             <span>
               Showing <strong className="text-[#FDE096] text-sm">{filteredServices.length}</strong> technology capabilities
             </span>
@@ -208,18 +208,18 @@ export const ServiceExplorer: React.FC<ServiceExplorerProps> = ({
                   </div>
 
                   {/* Card Action Buttons */}
-                  <div className="flex items-center gap-2.5">
+                  <div className="flex flex-col xs:flex-row items-stretch sm:items-center gap-2 sm:gap-2.5">
                     <button
                       onClick={() => setActiveModalService(service)}
-                      className="flex-1 flex items-center justify-center gap-1.5 py-3 rounded-xl text-xs font-bold text-white bg-[#1A1A26] hover:bg-[#242436] border border-white/15 transition-all shadow-md group-hover:border-[#D6B46A]/40"
+                      className="flex-1 flex items-center justify-center gap-1.5 py-2.5 sm:py-3 px-3 rounded-xl text-xs font-bold text-white bg-[#1A1A26] hover:bg-[#242436] border border-white/15 transition-all shadow-md group-hover:border-[#D6B46A]/40"
                     >
-                      <Layers className="w-3.5 h-3.5 text-[#D6B46A]" />
-                      <span>View Full Breakdown</span>
+                      <Layers className="w-3.5 h-3.5 text-[#D6B46A] shrink-0" />
+                      <span className="truncate">View Full Breakdown</span>
                     </button>
 
                     <button
                       onClick={() => onOpenContact(service.name)}
-                      className="px-4 py-3 rounded-xl text-xs font-black text-[#08080B] bg-gradient-to-r from-[#FDE096] to-[#D6B46A] hover:brightness-110 active:scale-95 transition-all shadow-[0_0_15px_rgba(214,180,106,0.3)]"
+                      className="px-4 py-2.5 sm:py-3 rounded-xl text-xs font-black text-[#08080B] bg-gradient-to-r from-[#FDE096] to-[#D6B46A] hover:brightness-110 active:scale-95 transition-all shadow-[0_0_15px_rgba(214,180,106,0.3)] text-center shrink-0"
                       title="Inquire about this capability"
                     >
                       Inquire

@@ -151,12 +151,12 @@ export const Footer: React.FC<FooterProps> = ({
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#71717A]">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#71717A] text-center sm:text-left">
           <div>
             © {new Date().getFullYear()} {BRAND_CONFIG.companyName}. All Rights Reserved. Directed by {BRAND_CONFIG.founderName}.
           </div>
 
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
             <button
               onClick={() => onOpenLegal("privacy")}
               className="hover:text-white transition-colors"

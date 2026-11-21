@@ -14,25 +14,25 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({ article, onClose, on
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#08080B]/85 backdrop-blur-xl animate-in fade-in duration-200 overflow-y-auto"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-[#08080B]/85 backdrop-blur-xl animate-in fade-in duration-200 overflow-y-auto"
       role="dialog"
       aria-modal="true"
     >
       <div 
-        className="relative w-full max-w-3xl my-8 bg-[#0F0F14] border border-[#D6B46A]/30 rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.9)] overflow-hidden"
+        className="relative w-full max-w-3xl my-auto bg-[#0F0F14] border border-[#D6B46A]/30 rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.9)] overflow-hidden max-h-[92dvh] flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="p-6 sm:p-8 border-b border-white/10 bg-gradient-to-r from-[#14141A] to-[#1C1C23] relative">
+        <div className="p-5 sm:p-8 border-b border-white/10 bg-gradient-to-r from-[#14141A] to-[#1C1C23] relative shrink-0">
           <button
             onClick={onClose}
-            className="absolute top-6 right-6 p-2 rounded-lg text-[#A1A1AA] hover:text-white hover:bg-white/10 transition-colors"
+            className="absolute top-5 right-5 p-2 rounded-lg text-[#A1A1AA] hover:text-white hover:bg-white/10 transition-colors"
             aria-label="Close article modal"
           >
             <X className="w-5 h-5" />
           </button>
 
-          <div className="flex flex-wrap items-center gap-3 text-xs text-[#A1A1AA] mb-3">
+          <div className="flex flex-wrap items-center gap-2.5 text-xs text-[#A1A1AA] mb-2 pr-8">
             <Badge variant="violet">{article.category}</Badge>
             <span className="flex items-center gap-1">
               <Clock className="w-3.5 h-3.5 text-[#D6B46A]" />
@@ -42,13 +42,13 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({ article, onClose, on
             <span>{article.publishedDate}</span>
           </div>
 
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white leading-tight">
+          <h2 className="text-xl sm:text-3xl font-extrabold text-white leading-tight pr-8">
             {article.title}
           </h2>
         </div>
 
         {/* Content */}
-        <div className="p-6 sm:p-8 space-y-6 max-h-[62vh] overflow-y-auto">
+        <div className="p-5 sm:p-8 space-y-6 overflow-y-auto flex-1">
           {/* Executive Summary */}
           <div className="p-4 rounded-xl bg-[#1C1C23]/60 border-l-4 border-[#D6B46A] text-xs sm:text-sm text-[#E8D5A5] leading-relaxed italic">
             "{article.summary}"

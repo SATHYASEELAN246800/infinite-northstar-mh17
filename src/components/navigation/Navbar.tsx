@@ -173,8 +173,8 @@ export const Navbar: React.FC<NavbarProps> = ({
             })}
           </nav>
 
-          {/* Action CTAs & Live Status Indicator */}
-          <div className="hidden sm:flex items-center gap-3">
+          {/* Action CTAs & Live Status Indicator (Desktop) */}
+          <div className="hidden lg:flex items-center gap-3">
             {/* Live Status Pill */}
             <div className="hidden xl:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-[11px] font-semibold text-emerald-300">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-live-dot" />
@@ -205,37 +205,52 @@ export const Navbar: React.FC<NavbarProps> = ({
             </button>
           </div>
 
-          {/* Mobile Menu Toggle Button */}
-          <div className="flex sm:hidden items-center gap-2">
+          {/* Tablet & Mobile Header Right Controls */}
+          <div className="flex lg:hidden items-center gap-2">
+            {/* WhatsApp Icon Pill on Mobile / Tablet */}
+            <a
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-2 sm:px-3 sm:py-1.5 rounded-lg text-xs font-bold text-[#C4B5FD] bg-[#8B5CF6]/15 border border-[#8B5CF6]/35 flex items-center gap-1.5"
+              aria-label="WhatsApp"
+            >
+              <MessageSquare className="w-4 h-4 text-[#A78BFA]" />
+              <span className="hidden sm:inline">WhatsApp</span>
+            </a>
+
             <button
               onClick={() => onOpenContact()}
-              className="px-3 py-1.5 rounded-lg text-xs font-bold text-[#08080B] bg-[#D6B46A]"
+              className="px-3 py-1.5 rounded-lg text-xs font-black text-[#08080B] bg-gradient-to-r from-[#FDE096] to-[#D6B46A] shadow-md"
             >
               Inquire
             </button>
+
+            {/* Navigation Hamburger Toggle (Visible on all screens < 1024px) */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-lg text-white hover:text-[#D6B46A] hover:bg-white/5 transition-colors focus:outline-none"
+              className="p-2 rounded-lg text-white hover:text-[#D6B46A] hover:bg-white/10 transition-colors focus:outline-none"
               aria-label="Toggle navigation menu"
             >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {mobileMenuOpen ? <X className="w-6 h-6 text-[#FDE096]" /> : <Menu className="w-6 h-6" />}
             </button>
           </div>
         </div>
       </div>
 
-      {/* Mobile Drawer */}
+      {/* Mobile & Tablet Drawer (Anchored directly under Navbar at all scroll heights) */}
       {mobileMenuOpen && (
-        <div className="lg:hidden fixed inset-x-0 top-[70px] bg-[#08080B]/98 backdrop-blur-3xl border-b border-[#D6B46A]/25 px-6 py-6 shadow-2xl animate-in slide-in-from-top duration-300 max-h-[85vh] overflow-y-auto">
-          <nav className="flex flex-col gap-2">
+        <div className="lg:hidden absolute inset-x-0 top-full bg-[#08080B]/98 backdrop-blur-3xl border-b border-[#D6B46A]/25 px-5 py-6 shadow-[0_25px_60px_rgba(0,0,0,0.95)] animate-in slide-in-from-top-2 duration-200 max-h-[85vh] overflow-y-auto">
+          <nav className="flex flex-col gap-1.5">
             {navLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="px-3 py-2.5 rounded-lg text-base font-semibold text-[#F5F5F7] hover:bg-white/5 hover:text-[#D6B46A] transition-colors"
+                className="px-3.5 py-3 rounded-xl text-sm font-semibold text-[#F5F5F7] hover:bg-white/5 hover:text-[#D6B46A] transition-colors flex items-center justify-between"
               >
-                {link.label}
+                <span>{link.label}</span>
+                <span className="text-xs text-white/30">→</span>
               </a>
             ))}
 
@@ -245,7 +260,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-center gap-2 w-full py-3 rounded-xl text-sm font-bold text-[#C4B5FD] bg-[#8B5CF6]/20 border border-[#8B5CF6]/40 shadow-lg"
+                className="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl text-sm font-bold text-[#C4B5FD] bg-[#8B5CF6]/20 border border-[#8B5CF6]/40 shadow-lg active:scale-98 transition-transform"
               >
                 <MessageSquare className="w-4 h-4" />
                 <span>Discuss on WhatsApp</span>
@@ -256,7 +271,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   setMobileMenuOpen(false);
                   onOpenContact();
                 }}
-                className="flex items-center justify-center gap-2 w-full py-3 rounded-xl text-sm font-extrabold text-[#08080B] bg-gradient-to-r from-[#FFF0D0] to-[#D6B46A] shadow-xl"
+                className="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl text-sm font-extrabold text-[#08080B] bg-gradient-to-r from-[#FFF0D0] to-[#D6B46A] shadow-xl active:scale-98 transition-transform"
               >
                 <Sparkles className="w-4 h-4" />
                 <span>Start a Project</span>

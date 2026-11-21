@@ -19,19 +19,19 @@ export const LegalModal: React.FC<LegalModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#08080B]/85 backdrop-blur-xl animate-in fade-in duration-200 overflow-y-auto"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-[#08080B]/85 backdrop-blur-xl animate-in fade-in duration-200 overflow-y-auto"
       role="dialog"
       aria-modal="true"
     >
       <div 
-        className="relative w-full max-w-3xl my-8 bg-[#0F0F14] border border-white/10 rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.9)] overflow-hidden"
+        className="relative w-full max-w-3xl my-auto bg-[#0F0F14] border border-white/10 rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.9)] overflow-hidden max-h-[92dvh] flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="p-6 border-b border-white/10 bg-[#14141A] flex items-center justify-between">
+        <div className="p-4 sm:p-6 border-b border-white/10 bg-[#14141A] flex items-center justify-between shrink-0">
           <div className="flex items-center gap-2">
-            <ShieldCheck className="w-5 h-5 text-[#D6B46A]" />
-            <h2 className="text-lg font-bold text-white">
+            <ShieldCheck className="w-5 h-5 text-[#D6B46A] shrink-0" />
+            <h2 className="text-base sm:text-lg font-bold text-white">
               Legal, Privacy &amp; Engagement Policies
             </h2>
           </div>
@@ -44,7 +44,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
         </div>
 
         {/* Tab Selection */}
-        <div className="flex border-b border-white/5 bg-[#0A0A0E] px-6">
+        <div className="flex border-b border-white/5 bg-[#0A0A0E] px-4 sm:px-6 shrink-0 overflow-x-auto">
           <button
             onClick={() => setActiveTab("privacy")}
             className={`py-3 px-4 text-xs font-semibold border-b-2 transition-colors ${
@@ -78,7 +78,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
         </div>
 
         {/* Body Content */}
-        <div className="p-6 sm:p-8 space-y-4 max-h-[60vh] overflow-y-auto text-xs sm:text-sm text-[#D1D5DB] leading-relaxed">
+        <div className="p-5 sm:p-8 space-y-4 overflow-y-auto flex-1 text-xs sm:text-sm text-[#D1D5DB] leading-relaxed">
           {activeTab === "privacy" && (
             <div className="space-y-4">
               <h3 className="text-base font-bold text-white">Data Privacy &amp; Handling Principles</h3>

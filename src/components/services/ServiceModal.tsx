@@ -27,42 +27,42 @@ export const ServiceModal: React.FC<ServiceModalProps> = ({
 
   return (
     <div 
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#08080B]/80 backdrop-blur-xl animate-in fade-in duration-200 overflow-y-auto"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-[#08080B]/85 backdrop-blur-xl animate-in fade-in duration-200 overflow-y-auto"
       role="dialog"
       aria-modal="true"
       aria-labelledby="service-modal-title"
     >
       <div 
-        className="relative w-full max-w-3xl my-8 bg-[#0F0F14] border border-[#D6B46A]/30 rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.9)] overflow-hidden"
+        className="relative w-full max-w-3xl my-auto bg-[#0F0F14] border border-[#D6B46A]/30 rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.9)] overflow-hidden max-h-[92dvh] flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Modal Header */}
-        <div className="relative p-6 sm:p-8 border-b border-white/10 bg-gradient-to-r from-[#14141A] via-[#1C1C23] to-[#14141A]">
+        <div className="relative p-5 sm:p-8 border-b border-white/10 bg-gradient-to-r from-[#14141A] via-[#1C1C23] to-[#14141A] shrink-0">
           {/* Close button */}
           <button
             onClick={onClose}
-            className="absolute top-6 right-6 p-2 rounded-lg text-[#A1A1AA] hover:text-white hover:bg-white/10 transition-colors focus:outline-none"
+            className="absolute top-5 right-5 p-2 rounded-lg text-[#A1A1AA] hover:text-white hover:bg-white/10 transition-colors focus:outline-none"
             aria-label="Close service details"
           >
             <X className="w-5 h-5" />
           </button>
 
-          <div className="flex flex-wrap items-center gap-2 mb-3">
+          <div className="flex flex-wrap items-center gap-2 mb-2 pr-8">
             <Badge variant="gold">{service.domain}</Badge>
             {service.badge && <Badge variant="violet">{service.badge}</Badge>}
           </div>
 
-          <h2 id="service-modal-title" className="text-2xl sm:text-3xl font-extrabold text-white mb-3">
+          <h2 id="service-modal-title" className="text-xl sm:text-3xl font-extrabold text-white mb-2 pr-8">
             {service.name}
           </h2>
 
-          <p className="text-sm sm:text-base text-[#D1D5DB] leading-relaxed">
+          <p className="text-xs sm:text-base text-[#D1D5DB] leading-relaxed">
             {service.longDesc}
           </p>
         </div>
 
         {/* Modal Content Body */}
-        <div className="p-6 sm:p-8 space-y-8 max-h-[62vh] overflow-y-auto">
+        <div className="p-5 sm:p-8 space-y-6 sm:space-y-8 overflow-y-auto flex-1">
           {/* What the Service Covers */}
           <div>
             <h3 className="text-sm font-bold tracking-wider uppercase text-[#E8D5A5] flex items-center gap-2 mb-4">
