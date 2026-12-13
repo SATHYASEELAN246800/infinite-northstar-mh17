@@ -107,7 +107,7 @@ const svg = `
       Founder &amp; CEO:
     </text>
     <text x="165" y="325" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" fill="#FDE096">
-      Sathiyaseelan
+      Sathyaseelan
     </text>
 
     <text x="365" y="325" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#A78BFA">

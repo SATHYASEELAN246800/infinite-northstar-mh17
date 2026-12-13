@@ -21,7 +21,7 @@ export const WhyUsSection: React.FC = () => {
       title: "Direct Founder-Led Execution",
       icon: UserCheck,
       color: "from-[#8B5CF6] to-[#C4B5FD] text-[#08080B]",
-      desc: "Work directly with Sathiyaseelan. No junior account managers, no layers of bureaucratic communication, and no game of telephone between requirements and code."
+      desc: "Work directly with Sathyaseelan. No junior account managers, no layers of bureaucratic communication, and no game of telephone between requirements and code."
     },
     {
       title: "Automation-First Thinking",

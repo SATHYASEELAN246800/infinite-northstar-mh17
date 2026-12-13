@@ -149,7 +149,7 @@ export const ServiceModal: React.FC<ServiceModalProps> = ({
         {/* Modal Footer CTA */}
         <div className="p-6 border-t border-white/10 bg-[#0A0A0E] flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-xs text-[#A1A1AA]">
-            Direct engineering engagement led by <span className="text-[#E8D5A5] font-semibold">Sathiyaseelan</span>
+            Direct engineering engagement led by <span className="text-[#E8D5A5] font-semibold">Sathyaseelan</span>
           </div>
 
           <button

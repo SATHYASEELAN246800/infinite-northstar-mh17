@@ -1,7 +1,7 @@
 export interface BrandConfig {
   companyName: string;
   brandCategory: string;
-  founderName: string; // Must always be Sathiyaseelan
+  founderName: string; // Must always be Sathyaseelan
   founderTitle: string;
   founderHeadline: string;
   founderBio: string[];
@@ -31,13 +31,13 @@ export interface BrandConfig {
 export const BRAND_CONFIG: BrandConfig = {
   companyName: "INFINITE NORTHSTAR MH17",
   brandCategory: "AI | Software | Automation | IT | Digital Technology | Engineering | Innovation",
-  founderName: "Sathiyaseelan",
+  founderName: "Sathyaseelan",
   founderTitle: "Founder & CEO",
   founderHeadline: "Driven by Technology. Guided by Vision.",
   founderBio: [
-    "INFINITE NORTHSTAR MH17 is founded and led by Sathiyaseelan, an independent multidisciplinary technology specialist focused on Artificial Intelligence, software engineering, intelligent automation, modern digital infrastructures, and practical technical problem-solving.",
+    "INFINITE NORTHSTAR MH17 is founded and led by Sathyaseelan, an independent multidisciplinary technology specialist focused on Artificial Intelligence, software engineering, intelligent automation, modern digital infrastructures, and practical technical problem-solving.",
     "The firm explores an expansive spectrum of AI and software capabilities, combining end-to-end full-stack development, agentic workflows, systems integration, legacy modernization, and productivity-focused engineering to address diverse technology requirements.",
-    "Driven by the belief in 'Infinite possibilities through intelligent technology,' Sathiyaseelan provides direct technical engagement, agile execution, and customized digital solutions tailored to the precise needs of startups, businesses, professionals, and forward-thinking innovators."
+    "Driven by the belief in 'Infinite possibilities through intelligent technology,' Sathyaseelan provides direct technical engagement, agile execution, and customized digital solutions tailored to the precise needs of startups, businesses, professionals, and forward-thinking innovators."
   ],
   primaryTagline: "Navigate the Future. Build Beyond Limits.",
   alternativeTagline: "One Technology Vision. Infinite Possibilities.",
@@ -49,10 +49,10 @@ export const BRAND_CONFIG: BrandConfig = {
   brandMission: "To deliver customized AI, software, automation and technology solutions that help individuals, businesses, organizations and institutions improve their capabilities, simplify workflows and build smarter digital systems.",
   brandPromise: "Broad Technology Expertise. Customized Solutions. Intelligent Execution.",
   trustStatement: "Multidisciplinary Technology Solutions | Independent | Customized",
-  contactEmail: "contact@infinitenorthstar.com",
-  contactPhone: "+1 (Configurable via config.ts)",
-  whatsappNumber: "1234567890", // Owner updates this single field with their phone number (e.g. 919876543210)
-  whatsappDisplay: "+1 (Configure in config.ts)",
+  contactEmail: "infinitenorthstar.mh17@gmail.com",
+  contactPhone: "+91 86670 68230",
+  whatsappNumber: "918667068230",
+  whatsappDisplay: "+91 86670 68230",
   whatsappDefaultMessage: "Hello INFINITE NORTHSTAR MH17, I would like to discuss a technology project.",
   locationArea: "Tamil Nadu, India • Global Remote & Custom Delivery",
   socialLinks: {

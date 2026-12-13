@@ -11,7 +11,7 @@ export const FAQS_DATA: FaqItem[] = [
     id: "faq-what-is-infinite-northstar",
     category: "General & Working Model",
     question: "What is INFINITE NORTHSTAR MH17 and who leads it?",
-    answer: "INFINITE NORTHSTAR MH17 is an independent, founder-led multidisciplinary technology solutions provider founded and directed by Sathiyaseelan. The firm provides tailored engineering across Artificial Intelligence, software development, intelligent automation, IT infrastructure, database systems, and digital productivity."
+    answer: "INFINITE NORTHSTAR MH17 is an independent, founder-led multidisciplinary technology solutions provider founded and directed by Sathyaseelan. The firm provides tailored engineering across Artificial Intelligence, software development, intelligent automation, IT infrastructure, database systems, and digital productivity."
   },
   {
     id: "faq-types-of-projects",

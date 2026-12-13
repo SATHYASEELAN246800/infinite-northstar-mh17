@@ -80,7 +80,7 @@ export function App() {
         {/* 5. Why Choose INFINITE NORTHSTAR MH17 */}
         <WhyUsSection />
 
-        {/* 6. Founder & CEO Profile: Sathiyaseelan */}
+        {/* 6. Founder & CEO Profile: Sathyaseelan */}
         <FounderSection onOpenContact={() => handleOpenContact("General Consultation with Founder")} />
 
         {/* 7. Technology Stack Showcase */}

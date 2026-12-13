@@ -9,9 +9,9 @@ export const StructuredData: React.FC = () => {
     "@type": "Organization",
     "name": BRAND_CONFIG.companyName,
     "alternateName": ["Infinite Northstar", "Northstar MH17"],
-    "url": "https://infinitenorthstar.com/",
-    "logo": "https://infinitenorthstar.com/logo.svg",
-    "image": "https://infinitenorthstar.com/logo.svg",
+    "url": "https://infinite-northstar-mh17.vercel.app/",
+    "logo": "https://infinite-northstar-mh17.vercel.app/logo.svg",
+    "image": "https://infinite-northstar-mh17.vercel.app/logo.svg",
     "founder": {
       "@type": "Person",
       "name": BRAND_CONFIG.founderName,
@@ -75,7 +75,7 @@ export const StructuredData: React.FC = () => {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": BRAND_CONFIG.companyName,
-    "url": "https://infinitenorthstar.com/",
+    "url": "https://infinite-northstar-mh17.vercel.app/",
     "description": BRAND_CONFIG.brandStatement,
     "publisher": {
       "@type": "Organization",
@@ -91,37 +91,37 @@ export const StructuredData: React.FC = () => {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://infinitenorthstar.com/"
+        "item": "https://infinite-northstar-mh17.vercel.app/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Capabilities",
-        "item": "https://infinitenorthstar.com/#services"
+        "item": "https://infinite-northstar-mh17.vercel.app/#services"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Solutions",
-        "item": "https://infinitenorthstar.com/#solutions"
+        "item": "https://infinite-northstar-mh17.vercel.app/#solutions"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": "SDLC",
-        "item": "https://infinitenorthstar.com/#sdlc"
+        "item": "https://infinite-northstar-mh17.vercel.app/#sdlc"
       },
       {
         "@type": "ListItem",
         "position": 5,
         "name": "Founder",
-        "item": "https://infinitenorthstar.com/#founder"
+        "item": "https://infinite-northstar-mh17.vercel.app/#founder"
       },
       {
         "@type": "ListItem",
         "position": 6,
         "name": "Contact",
-        "item": "https://infinitenorthstar.com/#contact"
+        "item": "https://infinite-northstar-mh17.vercel.app/#contact"
       }
     ]
   };

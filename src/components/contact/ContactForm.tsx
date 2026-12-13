@@ -128,7 +128,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ initialService = "", o
 
   // Generate preformatted WhatsApp message
   const generateWhatsAppMessage = () => {
-    const text = `Hello Sathiyaseelan, I would like to discuss a project with INFINITE NORTHSTAR MH17.%0A%0A*Name:* ${encodeURIComponent(formData.fullName || "Prospective Client")}%0A*Project Type:* ${encodeURIComponent(formData.projectType || "General Technology")}%0A*Description:* ${encodeURIComponent(formData.projectDescription || "Discuss custom requirements")}%0A*Budget:* ${encodeURIComponent(formData.budgetRange || "Flexible")}`;
+    const text = `Hello Sathyaseelan, I would like to discuss a project with INFINITE NORTHSTAR MH17.%0A%0A*Name:* ${encodeURIComponent(formData.fullName || "Prospective Client")}%0A*Project Type:* ${encodeURIComponent(formData.projectType || "General Technology")}%0A*Description:* ${encodeURIComponent(formData.projectDescription || "Discuss custom requirements")}%0A*Budget:* ${encodeURIComponent(formData.budgetRange || "Flexible")}`;
     return `https://wa.me/${BRAND_CONFIG.whatsappNumber}?text=${text}`;
   };
 
@@ -165,7 +165,7 @@ Required Tech: ${formData.requiredTechnologies || "To be determined"}`;
 
         <p className="text-sm text-[#D1D5DB] max-w-md mx-auto leading-relaxed mb-6">
           Thank you, <strong className="text-white">{formData.fullName}</strong>. Your project inquiry has been recorded. 
-          Sathiyaseelan will review your requirements and reach out via <strong className="text-[#E8D5A5]">{formData.preferredContactMethod}</strong> ({formData.email}).
+          Sathyaseelan will review your requirements and reach out via <strong className="text-[#E8D5A5]">{formData.preferredContactMethod}</strong> ({formData.email}).
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3">

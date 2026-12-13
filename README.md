@@ -8,7 +8,7 @@
 
 ### Overview
 
-**INFINITE NORTHSTAR MH17** is an independent, founder-led technology solutions website founded and directed by **Sathiyaseelan**.
+**INFINITE NORTHSTAR MH17** is an independent, founder-led technology solutions website founded and directed by **Sathyaseelan**.
 
 The platform showcases an extensive portfolio of technical capabilities across:
 - **Artificial Intelligence** (Agentic AI, RAG, Local Offline LLMs, Vision, NLP, Deep Learning, Safety)
@@ -23,7 +23,7 @@ The platform showcases an extensive portfolio of technical capabilities across:
 ### Key Architectural Highlights
 
 1. **Brand Identity & Philosophy**:
-   - Founder & CEO: **Sathiyaseelan** (strict exact spelling)
+   - Founder & CEO: **Sathyaseelan** (strict exact spelling)
    - Authentic, grounded engineering representation with zero fabricated customer numbers, fake awards, or artificial certifications.
    - Obsidian black (`#08080B`), metallic gold (`#D6B46A`), and electric violet (`#8B5CF6`) aesthetic with subtle geometric constellation canvas.
 
@@ -69,7 +69,7 @@ Generates an optimized static bundle in `/dist` ready for immediate deployment o
 
 ---
 
-### How the Owner (Sathiyaseelan) Can Edit & Expand
+### How the Owner (Sathyaseelan) Can Edit & Expand
 
 All content and configuration is completely centralized and modular:
 
@@ -77,7 +77,7 @@ All content and configuration is completely centralized and modular:
   Open [`src/data/config.ts`](./src/data/config.ts) and update `whatsappNumber` or `contactEmail`.
   ```ts
   whatsappNumber: "919876543210", // Enter phone number without + or spaces
-  contactEmail: "sathiyaseelan@yourdomain.com",
+  contactEmail: "infinitenorthstar.mh17@gmail.com",
   ```
 
 - **Add or Modify Services**:  
@@ -108,4 +108,4 @@ All content and configuration is completely centralized and modular:
 
 ---
 
-© 2026 INFINITE NORTHSTAR MH17. All rights reserved. Directed by Sathiyaseelan.
+© 2026 INFINITE NORTHSTAR MH17. All rights reserved. Directed by Sathyaseelan.

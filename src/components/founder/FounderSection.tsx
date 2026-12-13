@@ -122,7 +122,7 @@ export const FounderSection: React.FC<FounderSectionProps> = ({ onOpenContact })
                 onClick={onOpenContact}
                 className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 sm:py-4 rounded-xl text-xs font-black text-[#08080B] bg-gradient-to-r from-[#FFF5E1] via-[#FDE096] to-[#D6B46A] hover:brightness-110 active:scale-95 transition-all shadow-[0_0_30px_rgba(214,180,106,0.35)]"
               >
-                <span>Discuss a Requirement with Sathiyaseelan</span>
+                <span>Discuss a Requirement with Sathyaseelan</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
 

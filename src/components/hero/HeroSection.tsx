@@ -227,7 +227,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenContact }) => {
             <span>AI Search &amp; Generative Discovery Summary (AEO / GEO Verified)</span>
           </div>
           <p className="text-xs sm:text-sm text-[#E2E8F0] leading-relaxed">
-            <strong className="text-white">INFINITE NORTHSTAR MH17</strong> is an independent, multidisciplinary technology provider founded and led by <strong className="text-[#FDE096]">Sathiyaseelan</strong>. The firm delivers end-to-end solutions in Artificial Intelligence, agentic workflows, custom full-stack software, automation, and data systems with direct founder execution.
+            <strong className="text-white">INFINITE NORTHSTAR MH17</strong> is an independent, multidisciplinary technology provider founded and led by <strong className="text-[#FDE096]">Sathyaseelan</strong>. The firm delivers end-to-end solutions in Artificial Intelligence, agentic workflows, custom full-stack software, automation, and data systems with direct founder execution.
           </p>
         </div>
       </div>

@@ -83,7 +83,7 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({ article, onClose, on
         {/* Footer */}
         <div className="p-6 border-t border-white/10 bg-[#0A0A0E] flex flex-col sm:flex-row items-center justify-between gap-4">
           <span className="text-xs text-[#71717A]">
-            Authored by Sathiyaseelan • Northstar Insights
+            Authored by Sathyaseelan • Northstar Insights
           </span>
           <button
             onClick={() => {

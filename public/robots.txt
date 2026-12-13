@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://infinite-northstar-mh17.surge.sh/sitemap.xml
+Sitemap: https://infinite-northstar-mh17.vercel.app/sitemap.xml
