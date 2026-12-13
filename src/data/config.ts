@@ -56,7 +56,7 @@ export const BRAND_CONFIG: BrandConfig = {
   whatsappDefaultMessage: "Hello INFINITE NORTHSTAR MH17, I would like to discuss a technology project.",
   locationArea: "Tamil Nadu, India • Global Remote & Custom Delivery",
   socialLinks: {
-    github: "https://github.com/",
+    github: "https://github.com/SATHYASEELAN246800",
     linkedin: "https://linkedin.com/in/",
     twitter: "https://twitter.com/"
   }

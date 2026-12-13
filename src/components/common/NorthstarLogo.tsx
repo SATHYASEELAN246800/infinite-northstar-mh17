@@ -14,7 +14,7 @@ export const NorthstarLogo: React.FC<NorthstarLogoProps> = ({
   const symbolSize = size === "sm" ? 34 : size === "lg" ? 54 : 42;
 
   return (
-    <div className={`flex items-center gap-2.5 sm:gap-3.5 select-none ${className}`}>
+    <div className={`flex items-center gap-2 sm:gap-3.5 select-none min-w-0 ${className}`}>
       {/* Geometric Northstar Symbol */}
       <div className="relative shrink-0 flex items-center justify-center">
         {/* Subtle ambient backglow on logo */}
@@ -26,7 +26,9 @@ export const NorthstarLogo: React.FC<NorthstarLogoProps> = ({
           viewBox="0 0 64 64"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="relative z-10 transition-transform duration-500 hover:rotate-45"
+          className={`relative z-10 transition-transform duration-500 hover:rotate-45 ${
+            size === "md" ? "w-8 h-8 sm:w-[42px] sm:h-[42px]" : ""
+          }`}
           aria-hidden="true"
         >
           <defs>
@@ -85,14 +87,14 @@ export const NorthstarLogo: React.FC<NorthstarLogoProps> = ({
       {showText && (
         <div className="flex flex-col text-left shrink-0">
           <div className="flex items-center gap-1 sm:gap-2">
-            <span className="font-['Space_Grotesk',sans-serif] font-black tracking-tight xs:tracking-normal sm:tracking-wider text-white text-[13px] xs:text-sm sm:text-base lg:text-lg drop-shadow-[0_2px_10px_rgba(255,255,255,0.2)] whitespace-nowrap">
+            <span className="font-['Space_Grotesk',sans-serif] font-black tracking-tight sm:tracking-wider text-white text-[11.5px] sm:text-sm lg:text-sm xl:text-base drop-shadow-[0_2px_10px_rgba(255,255,255,0.2)] whitespace-nowrap">
               INFINITE NORTHSTAR
             </span>
-            <span className="text-[9px] sm:text-xs font-black px-1 sm:px-2 py-0.5 rounded-md bg-gradient-to-r from-[#D6B46A]/25 to-[#FDE096]/20 text-[#FDE096] border border-[#D6B46A]/50 shadow-[0_0_12px_rgba(214,180,106,0.25)] shrink-0">
+            <span className="text-[8.5px] sm:text-xs font-black px-1 sm:px-2 py-0.5 rounded-md bg-gradient-to-r from-[#D6B46A]/25 to-[#FDE096]/20 text-[#FDE096] border border-[#D6B46A]/50 shadow-[0_0_12px_rgba(214,180,106,0.25)] shrink-0">
               MH17
             </span>
           </div>
-          <span className="text-[8px] sm:text-[10px] font-bold tracking-[0.15em] sm:tracking-[0.22em] text-[#C4B5FD] uppercase mt-0.5 whitespace-nowrap">
+          <span className="text-[7.5px] sm:text-[10px] font-bold tracking-[0.09em] sm:tracking-[0.2em] text-[#C4B5FD] uppercase mt-0.5 whitespace-nowrap">
             AI • Software • Automation • IT
           </span>
         </div>

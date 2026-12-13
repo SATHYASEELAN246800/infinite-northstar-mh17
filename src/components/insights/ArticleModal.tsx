@@ -34,12 +34,14 @@ export const ArticleModal: React.FC<ArticleModalProps> = ({ article, onClose, on
 
           <div className="flex flex-wrap items-center gap-2.5 text-xs text-[#A1A1AA] mb-2 pr-8">
             <Badge variant="violet">{article.category}</Badge>
-            <span className="flex items-center gap-1">
-              <Clock className="w-3.5 h-3.5 text-[#D6B46A]" />
-              {article.readTime}
-            </span>
-            <span>•</span>
-            <span>{article.publishedDate}</span>
+            <div className="flex items-center gap-2 whitespace-nowrap">
+              <span className="flex items-center gap-1">
+                <Clock className="w-3.5 h-3.5 text-[#D6B46A]" />
+                {article.readTime}
+              </span>
+              <span>•</span>
+              <span>{article.publishedDate}</span>
+            </div>
           </div>
 
           <h2 className="text-xl sm:text-3xl font-extrabold text-white leading-tight pr-8">
